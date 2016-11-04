@@ -11,7 +11,10 @@ deocamdată pun o schiță să vă faceți o idee despre ce este vorba:
 
 ![alt tag](http://imageshack.com/a/img924/1379/puL1RS.jpg)
 
+Deocamdată se află în faza de proiectare CAD.
 
+Imagine din procesul de proiectare:
+![alt tag](http://imageshack.com/a/img924/413/ja7ENn.jpg)
 
 
 Schemă arhitecturală:
