@@ -9,7 +9,7 @@ După ce am căutat prin sertare să văd ce piese deținem, am găsit:
 Am gândit puțin și am zis că putem face cu componentele de mai sus un proiect făinuț, 
 deocamdată pun o schiță să vă faceți o idee despre ce este vorba:
 
-![alt tag](http://imageshack.com/a/img924/1379/puL1RS.jpg
+![alt tag](http://imageshack.com/a/img924/1379/puL1RS.jpg)
 
 
 
