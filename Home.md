@@ -16,6 +16,8 @@ Deocamdată se află în faza de proiectare CAD.
 Imagine din procesul de proiectare:
 ![alt tag](http://imageshack.com/a/img924/413/ja7ENn.jpg)
 
+![](http://imageshack.com/a/img922/9387/L7qlen.jpg)
+
 
 Schemă arhitecturală:
 
