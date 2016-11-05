@@ -12,6 +12,7 @@ deocamdată pun o schiță să vă faceți o idee despre ce este vorba:
 ![alt tag](http://imageshack.com/a/img924/1379/puL1RS.jpg)
 
 - Progres:
+![alt tag](https://github.com/vrsz/OuBot/blob/master/Imagini%20din%20proces/Stadiu2.JPG)
 ![alt tag](https://github.com/vrsz/OuBot/blob/master/Imagini%20din%20proces/Stadiu1.JPG)
 
 Altă schemă:
