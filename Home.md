@@ -1,20 +1,11 @@
-**Salut, aceasta este o pagină de prezentare a proiectului OuBot **
-
-După ce am căutat prin sertare să văd ce piese deținem, am găsit:
-
- - Două motoare pas cu pas Teac (de pe floppy-drive mai vechi)
- - O platformă de dezvoltare Arduino Uno și una Leonardo
- - Servomecanism am găsit dar pe viitor va trebui procurat unul bun
-
-Am gândit puțin și am zis că putem face cu componentele de mai sus un proiect făinuț, 
-deocamdată pun o schiță să vă faceți o idee despre ce este vorba:
+** OuBot **
+![](https://imagizer.imageshack.us/v2/628x472q90/921/R4GRs9.jpg)
 
 ![alt tag](http://imageshack.com/a/img924/1379/puL1RS.jpg)
 
 
 
-Altă schemă:
-![](https://imagizer.imageshack.us/v2/628x472q90/921/R4GRs9.jpg)
+
 
 Deocamdată se află în faza de proiectare CAD.
 
